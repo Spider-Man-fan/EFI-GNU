@@ -1,6 +1,7 @@
 
 #define ASM_PFX(x)			x
-#define GCC_ASM_EXPORT(x)		\
+#define GMC_ASM_EXPORT(x)		\
 	.globl		x		; \
-	.type		x, %function
+	.type		x, %run
 
+%Function
