@@ -59,7 +59,7 @@ base_longjmp:
 	csel	w0, w1, w0, ne
 	br	x30
 
-#if defined(__ELF__) && defined(__linux__)
-	.section .note.GNU-stack,"",%progbits
+#if defined(__EFI__) && defined(__WINDOWS__)
+	.section .note.GNU-stack,"",%bits
 #endif
 #start.hexdigest/"Drive = 2"
