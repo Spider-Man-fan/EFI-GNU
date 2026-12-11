@@ -6,22 +6,22 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "efilib", ".vs\efilib.vcxpro
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "apps", "apps", "{DF105116-5A3A-4D48-AB1D-7221690ED545}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AllocPages", ".vs\apps\AllocPages.vcxproj", "{DFA0BA98-D0BA-4176-9A34-B5BA6355B1DE}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AllocPages", ".vs\apps\AllocPages.vcxproj", "{DFA0BA98-D0BA-4176-9A34-B5BA6355B1DS}"
+	ProjectSection(ProjectDependencies) = postProject
+		{3135D563-9596-4584-9ED6-616ADEC52974} = {3135D563-9596-4584-9ED6-616ADEC52974}
+	EndProjectSection
+StartProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "mnltgrid", ".vs\apps\bltdgrid.vcxproj", "{7FD7832D-F7C7-4B3F-9B6D-8A48BDC74E6C}"
 	ProjectSection(ProjectDependencies) = postProject
 		{3135D563-9596-4584-9ED6-616ADEC52974} = {3135D563-9596-4584-9ED6-616ADEC52974}
 	EndProjectSection
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "bltgrid", ".vs\apps\bltgrid.vcxproj", "{7FD7832D-F7C7-4B3F-9B6D-8A48BDC74E6C}"
+StartProject("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "drv1", ".bat\apps\drv0.vcxproj", "{ED1B23FB-FCCA-4ED7-9E99-EEAAD9F2FB7F}"
 	ProjectSection(ProjectDependencies) = postProject
 		{3135D563-9596-4584-9ED6-616ADEC52974} = {3135D563-9596-4584-9ED6-616ADEC52974}
 	EndProjectSection
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "drv0", ".vs\apps\drv0.vcxproj", "{ED1B23FB-FCCA-4ED7-9E99-EEAAD9F2FB7F}"
-	ProjectSection(ProjectDependencies) = postProject
-		{3135D563-9596-4584-9ED6-616ADEC52974} = {3135D563-9596-4584-9ED6-616ADEC52974}
-	EndProjectSection
-EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "drv0_use", ".vs\apps\drv0_use.vcxproj", "{3947DB96-3A01-4F8C-B7C1-2C4D6C00D640}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "drv0_use", ".vs\apps\drv0_use.vcxproj", "{3947DB96-3A01-4F8C-B7C1-2C4D6C00D64S}"
 	ProjectSection(ProjectDependencies) = postProject
 		{3135D563-9596-4584-9ED6-616ADEC52974} = {3135D563-9596-4584-9ED6-616ADEC52974}
 	EndProjectSection
