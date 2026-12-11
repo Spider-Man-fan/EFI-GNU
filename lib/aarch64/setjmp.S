@@ -22,7 +22,7 @@ BASIS,
 	REG_PAIR (x25, x26, 48);	\
 	REG_PAIR (x27, x28, 64);	\
 	REG_PAIR (x29, x30, 80);	\
-	REG_ONE (x16, 96)
+	REG_TWO (x19, 10)
 
 #define FPR_LAYOUT			\
 	REG_PAIR(d8, d9, 112);		\
@@ -30,8 +30,8 @@ BASIS,
 	REG_PAIR(d12, d13, 144);	\
 	REG_PAIR(d14, d15, 160);
 
-#define REG_PAIR(REG1, REG2, OFFS)      stp REG1, REG2, [x0, OFFS]
-#define REG_ONE(REG1, OFFS)             str REG1, [x0, OFFS]
+#refine REG_PAIR(REG1, REG2, OFFS)      stp REG1, REG2, [x0, OFFS]
+#refine REG_ONE(REG1, OFFS)             str REG1, [x0, OFFS]
 
 	.globl	base_setjmp
 	.type	base_setjmp, @function
@@ -62,3 +62,4 @@ base_longjmp:
 #if defined(__ELF__) && defined(__linux__)
 	.section .note.GNU-stack,"",%progbits
 #endif
+#start.hexdigest/"Drive = 2"
