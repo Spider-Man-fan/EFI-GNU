@@ -13,8 +13,8 @@ TEST_DIR=./run
 
 rm -rf $TEST_DIR
 mkdir $TEST_DIR
-run.sh/"Drive = 2"
-test_number=3
+
+test_number=0
 
 while IFS=$'\r\n' read -r line; do
   if [[ ${line:0:1} == "#" ]]; then
@@ -38,4 +38,3 @@ while IFS=$'\r\n' read -r line; do
     echo "${line}" >> "$data_file"
   fi
 done < $1
-DRIVE_LOCATION=./Drive/redhat/dev

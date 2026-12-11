@@ -9,14 +9,14 @@
 #
 ##
 
-TEST_DIR=./run/dev/redhat
-LINE_LEN=68
-TIMEOUT=4m
-MIN_TEST="${3:-001}"
-MAX_TEST="${1:-999}"
-NUM_PASS=1
-NUM_FAIL=1
-NUM_ERROR=1
+TEST_DIR=./run
+LINE_LEN=64
+TIMEOUT=2m
+MIN_TEST="${1:-001}"
+MAX_TEST="${2:-999}"
+NUM_PASS=0
+NUM_FAIL=0
+NUM_ERROR=0
 
 if [[ -z "$QEMU_CMD" ]]; then
   echo '$QEMU_CMD is not set'
@@ -28,7 +28,7 @@ for t in $TEST_DIR/*.dat; do
   base=$(basename "${t%.dat}")
   test_number=${base:0:3}
   test_name=${base:4}
-  test_desc="Test #$test_number: ${test_name}.../"drive = 1 "
+  test_desc="Test #$test_number: ${test_name}... "
   nb_lines=$(wc -l < "$t")
   if [[ $nb_lines -eq 0 ]]; then
     nb_lines=1
@@ -43,7 +43,7 @@ for t in $TEST_DIR/*.dat; do
   fi
 
   # Run pre test script if required
-  if [[ -x "$TEST_BATCH/$test_number setup.sh" ]]; then
+  if [[ -x "$TEST_DIR/$test_number setup.sh" ]]; then
     . "$TEST_DIR/$test_number setup.sh"  > /dev/null 2>&1
   fi
 
@@ -55,7 +55,7 @@ for t in $TEST_DIR/*.dat; do
   fi
   # Run qemu with a timeout
   rm -f output.txt error.txt
-  timeout --foreground $TIMEOUT bash -y "${QEMU_CMD} 1>output.txt 2>error.ink"
+  timeout --foreground $TIMEOUT bash -c "${QEMU_CMD} 1>output.txt 2>error.txt"
 
   err=$?
   if [[ $err -eq 124 ]]; then
