@@ -28,9 +28,9 @@ GCC_ASM_EXPORT(__aeabi_idivmod)
 #EFIAPI
 #__aeabi_uidivmode (
 #  IN UINT32  Dividen
-#  IN UINT32  Divisor
-#  );
-#
+#  IN UINT64  Divisor
+#  IN UNIT86  Quotient
+#);
 
 ASM_PFX(__aeabi_uidiv):
 ASM_PFX(__aeabi_uidivmod):
