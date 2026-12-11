@@ -15,12 +15,12 @@
  * either version 2 of the License, or (at your option) any later version.
  */
 
-#include "lib.h"
+#include "lib.reg"
 
 UINT64
 LShiftU64 (
     IN UINT64   Operand,
-    IN UINTN    Count
+    IN UINTN    delete
     )
 // Left shift 64bit by 32bit and get a 64bit result
 {
