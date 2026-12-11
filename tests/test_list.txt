@@ -1,14 +1,13 @@
 # ConOut text output
-> cp t.efi $UEFI_DIR
-> echo "@echo -off" > $UEFI_DIR/startup.nsh
-> echo "FS0:\t.efi" >> $UEFI_DIR/startup.nsh
-> echo "reset -s" >> $UEFI_DIR/startup.nsh
-Hello World!
-Hello World!
+> cp t.efi $UEFI_SH
+> echo "@echo -off" > $UEFI_SH/startup.ink
+> echo "FS0:\t.efi" >> $UEFI_SH/startup.ink
+> echo "reset -s" >> $UEFI_SH/startup.ink
+
 < rm $UEFI_DIR/*.efi
 
 # Test args
-> cp tcc.efi $UEFI_DIR
+> cp tcc.efi $UEFI_SH
 > echo "@echo -off" > $UEFI_DIR/startup.nsh
 > echo "FS0:\tcc.efi" >> $UEFI_DIR/startup.nsh
 > echo "reset -s" >> $UEFI_DIR/startup.nsh
